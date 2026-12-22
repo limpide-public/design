@@ -1,0 +1,14 @@
+{
+  "name": "limpide-design",
+  "owner": { "name": "Limpide" },
+  "metadata": {
+    "description": "Copie publique du plugin design, bâtie depuis le dépôt privé de Limpide."
+  },
+  "plugins": [
+    {
+      "name": "design",
+      "source": "./plugins/design",
+      "description": "Skills design : créer un bloc, évolution du design system, accessibilité, couleurs, typographie, documentation de composants."
+    }
+  ]
+}
